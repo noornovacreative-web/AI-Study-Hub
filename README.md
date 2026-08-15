@@ -13,41 +13,45 @@ The project is currently under development, with core features being designed an
 ## Key Features
 
 ### AI Tools Directory
-
-A centralized directory where students can discover useful AI tools for learning, creativity, productivity, and digital tasks.
+A centralized directory that helps students discover useful AI tools for learning, creativity, productivity, and digital work.
 
 ### Prompt Library
-
-A collection of practical prompts designed to help students get better results from AI tools.
+A practical collection of prompts designed to help students use AI tools more effectively for different tasks.
 
 ### AI Definitions
+A beginner-friendly learning section that explains important AI concepts and terminology in simple language.
 
-A simple learning feature that helps students understand AI-related terms and concepts through easy-to-understand definitions.
+### Student-Focused Learning Experience
+The platform is designed with a simple and accessible interface to make AI learning easier for students and beginners.
 
-## Design Goals
+## Project Highlights
 
-- Simple and student-friendly interface
-- Mobile-friendly experience
-- Easy AI tool discovery
-- Practical learning resources
-- Clean and modern UI
-- Beginner-friendly AI education
+- Multi-page AI learning platform
+- Modern AI-focused UI design
+- Student-friendly navigation
+- AI tools discovery system
+- Prompt library
+- AI learning resources
+- Responsive design approach
+- AI-assisted development workflow
 
-## Development
+## Development Workflow
 
-**AI Development Tool:** Claude
+1. Researched the needs of students learning AI.
+2. Planned the structure and key features of the platform.
+3. Designed the user interface and page structure.
+4. Used Claude for AI-assisted development and problem solving.
+5. Tested the project and refined the user experience.
+6. Created a working prototype with multiple pages and features.
 
-**Project Type:** AI Learning Platform
-
-**Status:** Work in Progress
 
 ## My Role
 
 I designed the concept, planned the features, developed the project, and explored AI-powered functionality to create a practical learning platform for students.
 
-## Screenshots
+## Demo
 
-Project screenshots will be added here as development progresses.
+[Watch AI Study Hub Working Demo](https://drive.google.com/file/d/1hXKgFShyIPT4DZzm03cqA06ar5lsM6UN/view?usp=sharing)
 
 ## Future Improvements
 
@@ -57,12 +61,5 @@ Project screenshots will be added here as development progresses.
 - Personalized study tools
 - Additional AI categories
 - Improved mobile experience
-
-## What I Learned
-
-- AI product development
-- AI-assisted development
-- UI/UX planning
-- Prompt engineering
 - AI tool research
 - Digital product development
